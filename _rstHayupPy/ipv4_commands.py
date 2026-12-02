@@ -67,6 +67,7 @@ i2_commands = [
     f'network {bgp["net_32"]} mask {ip["mask_24"]}',
     f'network {bgp["net_25"]} mask {ip["mask_24"]}',
     f'network {bgp["net_24"]} mask {ip["mask_24"]}',
+    'network 207.7.7.0 mask 255.255.255.0',
     'exit',
     'exit',
 ]
